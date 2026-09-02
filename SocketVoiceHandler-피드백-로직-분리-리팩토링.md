@@ -53,10 +53,9 @@ Controller → Service → Repository 계층 구조를 지키면서, 피드백 �
 ### 세부 변경 사항
 
 1. **`ChatMessageService.getMsgTextByMsgId(msgId)` 추가** — 클라이언트가 `msgText`를 직접 실어 보내던 기존 방식을 없애고, 서버가 이미 저장해둔 원본(`chatMessageRepository`)에서 직접 조회하도록 변경. 클라이언트가 임의의 텍스트를 `msgId`에 붙여 조작할 수 있는 여지를 제거.
-2. **`ChatFeedbackController` 신설** — `GET /chatFeedback/{feedbackType}/{msgId}`를 처리하는 얇은 REST 컨트롤러. 조회는 Service에, DB 저장은 Repository에 위임.
+2. **`ChatFeedbackController` 컨트롤러 새로 추가** — `GET /chatFeedback/{feedbackType}/{msgId}`를 처리하는 얇은 REST 컨트롤러. 조회는 Service에, DB 저장은 Repository에 위임.
 3. **`SocketVoiceHandler`에서 `handleTextMessage`, `FeedbackRepository` 필드, 관련 import 제거** — 이제 세션 관리 + 음성 파이프라인만 담당.
 4. **`dto/GPT/FeedbackMessage` 삭제** — 더 이상 쓰는 곳이 없어 정리.
-5. **`GPTService`의 `feedbackType` 비교 문자열 수정** — `"formal / informal"` → `"formalinformal"`로 통일해 프론트가 실제로 보내는 값과 일치시킴.
 
 
 ---
