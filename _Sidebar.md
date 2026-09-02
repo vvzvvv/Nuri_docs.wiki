@@ -1,2 +1,2 @@
 ### 백엔드 이슈
-- SocketVoiceHandler 피드백 로직 분리 리팩토링
+- [SocketVoiceHandler 피드백 로직 분리 리팩토링](https://github.com/vvzvvv/Nuri_docs/wiki/SocketVoiceHandler-%ED%94%BC%EB%93%9C%EB%B0%B1-%EB%A1%9C%EC%A7%81-%EB%B6%84%EB%A6%AC-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81)
