@@ -48,7 +48,9 @@ Controller → Service → Repository 계층 구조를 지키면서, 피드백 �
 
 ### After: 책임별로 분리된 구조
 
-ㅁㅁㅁ
+
+<img alt="스크린샷 2026-09-23 오후 4 15 28" src="https://github.com/user-attachments/assets/15098d99-95e2-4d2c-bbd1-3e1ca4dca2fa" />
+
 
 ### 요청 흐름 (After)
 
