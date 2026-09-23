@@ -18,7 +18,9 @@ WebSocket 핸들러 하나(`SocketVoiceHandler`)가 "음성 처리"와 "GPT 피�
 
 ### Before: 하나의 클래스가 4가지 이유로 바뀔 수 있는 상태
 
-ㅁㅁㅁ
+
+<img alt="스크린샷 2026-09-23 오후 4 04 04" src="https://github.com/user-attachments/assets/940317f1-3bd6-48c7-88d1-4892b7aecf13" />
+
 
 프론트는 이미 `GET /chatFeedback/{option}/{msgId}`라는 REST 방식으로 넘어가 있었고, WebSocket으로 피드백을 요청하던 옛날 코드는 전부 주석 처리되어 있었습니다. 즉 "코드가 길고 지저분하다"는 스타일 문제가 아니라, **사용자가 앱에서 피드백 버튼을 눌러도 아무 응답도 오지 않는 실제 기능 결함**이었습니다.
 
