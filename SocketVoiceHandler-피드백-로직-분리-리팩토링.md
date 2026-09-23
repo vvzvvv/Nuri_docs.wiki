@@ -54,7 +54,7 @@ Controller → Service → Repository 계층 구조를 지키면서, 피드백 �
 
 ### 요청 흐름 (After)
 
-ㅁㅁㅁ
+<img alt="스크린샷 2026-09-23 오후 4 24 26" src="https://github.com/user-attachments/assets/c9a11ef3-d5d4-4982-a7be-a53cdfc94dc0" />
 
 ### 세부 변경 사항
 
@@ -64,12 +64,3 @@ Controller → Service → Repository 계층 구조를 지키면서, 피드백 �
 4. **`dto/GPT/FeedbackMessage` 삭제** — 더 이상 쓰는 곳이 없어 정리.
 
 
----
-
-## 4. 결과 
-
-| 항목 | Before | After |
-|---|---|---|
-| `SocketVoiceHandler`의 책임 | 4개 (세션/음성/피드백/랭킹) | 3개 (세션/음성/랭킹) |
-| `GET /chatFeedback/{type}/{id}` 응답 | 404 (엔드포인트 없음) | 200 OK, `{ "content": "..." }` |
-| 피드백 저장 방식 | WebSocket 핸들러가 Repository 직접 호출 | Controller → Service → Repository 계층 유지 |
